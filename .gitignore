@@ -1,0 +1,6 @@
+/artifacts/
+*.bak
+*.tmp
+*.user
+*.suo
+.vs/
