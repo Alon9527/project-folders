@@ -1,0 +1,6 @@
+﻿ProjectFolders/1
+1
+base
+base	产品视觉
+9c5d84a973ac4df7b96bf73035ce287b	视频制作
+5c23624c315e41bd9aa7a12e94df332c	产品渲染
